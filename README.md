@@ -1,4 +1,4 @@
-# Jaromil Jantar Tarassova — Portfolio Website
+# Tony Tan — Portfolio Website
 
 A responsive personal portfolio website built with plain HTML, CSS, and JavaScript.
 
